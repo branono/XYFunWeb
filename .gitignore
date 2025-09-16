@@ -1,0 +1,23 @@
+# Hugo 生成的站点目录
+/public/
+/resources/_gen/
+
+# 缓存目录
+/.hugo_build.lock
+/.hugo_build.lock.pid
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+
+# 编辑器生成的文件
+# 如果你使用 VS Code，可以取消注释以下行
+# .vscode/
+*.swp
+*.swo
+
+# 日志文件
+*.log
+
+# 本地环境变量文件（如果有的话）
+.env
